@@ -2,16 +2,22 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://sprintml.com/blog/</loc>
-    <lastmod>2026-07-06T00:00:00+00:00</lastmod>
+    <loc>https://sprintml.com/blog/2026-11-30-membership-privacy-preference-post-training/</loc>
+    <lastmod>2026-11-30T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://sprintml.com/blog/2026-07-06-block-concept-removal/</loc>
-    <lastmod>2026-07-06T00:00:00+00:00</lastmod>
+    <loc>https://sprintml.com/blog/</loc>
+    <lastmod>2026-11-30T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://sprintml.com/tags/privacy-membership-inference-llm-post-training-preference-optimization-benchmark/</loc>
+    <lastmod>2026-11-30T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://sprintml.com/</loc>
-    <lastmod>2026-07-06T00:00:00+00:00</lastmod>
+    <lastmod>2026-11-30T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://sprintml.com/tags/</loc>
+    <lastmod>2026-11-30T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://sprintml.com/blog/2026-07-06-block-concept-removal/</loc>
     <lastmod>2026-07-06T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://sprintml.com/tags/text-to-image-diffusion-models-concept-removal-unlearning-safety/</loc>

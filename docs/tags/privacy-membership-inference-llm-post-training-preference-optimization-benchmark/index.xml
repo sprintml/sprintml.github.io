@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Privacy Membership-Inference Llm Post-Training Preference-Optimization Benchmark on SprintML</title>
+		<link>https://sprintml.com/tags/privacy-membership-inference-llm-post-training-preference-optimization-benchmark/</link>
+		<description>Recent content in Privacy Membership-Inference Llm Post-Training Preference-Optimization Benchmark on SprintML</description>
+		<generator>Hugo</generator>
+		<language>en-us</language>
+		
+		
+		
+		
+			<lastBuildDate>Mon, 30 Nov 2026 00:00:00 +0000</lastBuildDate>
+		
+			<atom:link href="https://sprintml.com/tags/privacy-membership-inference-llm-post-training-preference-optimization-benchmark/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Benchmarking Membership Privacy Risks in Preference-Based LLM Post-Training</title>
+				<link>https://sprintml.com/blog/2026-11-30-membership-privacy-preference-post-training/</link>
+				<pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+				<guid>https://sprintml.com/blog/2026-11-30-membership-privacy-preference-post-training/</guid>
+				<description>&lt;p align=&#34;center&#34;&gt;&#xA;  &lt;strong&gt;Accepted at NeurIPS 2026, Track on Evaluations and Datasets&lt;/strong&gt;&#xA;&lt;/p&gt;&#xA;&lt;center&gt;&#xA;  Lorenzo Rossi,&#xA;  Kaif Shaikh,&#xA;  &lt;a href=&#34;https://franziska-boenisch.de/&#34;&gt;Franziska Boenisch&lt;/a&gt;,&#xA;  &lt;a href=&#34;https://adam-dziedzic.com/&#34;&gt;Adam Dziedzic&lt;/a&gt;&#xA;  &lt;br&gt;&lt;br&gt;&#xA;  CISPA Helmholtz Center for Information Security&#xA;  &lt;br&gt;&lt;br&gt;&#xA;&lt;/center&gt;&#xA;&lt;p align=&#34;center&#34;&gt;&#xA;  &lt;strong&gt;&lt;a href=&#34;https://openreview.net/forum?id=TIAqMV9Kzf&#34;&gt;Paper&lt;/a&gt;&lt;/strong&gt;&#xA;  &amp;nbsp;|&amp;nbsp;&#xA;  &lt;strong&gt;&lt;a href=&#34;https://openreview.net/pdf?id=TIAqMV9Kzf&#34;&gt;PDF&lt;/a&gt;&lt;/strong&gt;&#xA;  &amp;nbsp;|&amp;nbsp;&#xA;  &lt;strong&gt;&lt;a href=&#34;https://neurips.cc/virtual/2026/poster/139392&#34;&gt;Poster&lt;/a&gt;&lt;/strong&gt;&#xA;  &amp;nbsp;|&amp;nbsp;&#xA;  &lt;strong&gt;&lt;a href=&#34;#bibtex&#34;&gt;BibTeX&lt;/a&gt;&lt;/strong&gt;&#xA;&lt;/p&gt;&#xA;&lt;hr&gt;&#xA;&lt;p&gt;&lt;strong&gt;TL;DR:&lt;/strong&gt; Preference-based post-training uses records that contain a prompt, a preferred response, and a dispreferred response. We benchmark membership inference attacks (MIAs) on these complete records. Measured leakage depends on the audited record statistic and the post-training objective, and single-response audits under-report it.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

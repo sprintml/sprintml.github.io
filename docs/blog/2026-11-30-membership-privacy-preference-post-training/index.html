@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+  <meta charset="utf-8" />
+  <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+
+  <title>Benchmarking Membership Privacy Risks in Preference-Based LLM Post-Training</title>
+  <meta content="" name="description" />
+  <meta content="" name="keywords" />
+
+  
+  <link href="/assets/img/favicon.png" rel="icon" />
+  <link href="/assets/img/apple-touch-icon.png" rel="apple-touch-icon" />
+
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=GFS+Didot&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+    rel="stylesheet"
+  />
+
+  
+  <link href="/assets/vendor/aos/aos.css" rel="stylesheet" />
+  <link
+    href="/assets/vendor/bootstrap/css/bootstrap.min.css"
+    rel="stylesheet"
+  />
+  <link
+    href="/assets/vendor/bootstrap-icons/bootstrap-icons.css"
+    rel="stylesheet"
+  />
+  <link href="/assets/vendor/boxicons/css/boxicons.min.css" rel="stylesheet" />
+  <link
+    href="/assets/vendor/glightbox/css/glightbox.min.css"
+    rel="stylesheet"
+  />
+  <link href="/assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet" />
+
+  
+  <link href="/assets/css/style.css" rel="stylesheet" />
+
+  
+<script>
+  window.MathJax = {
+    tex: {
+      displayMath: [
+        ["$$", "$$"],
+        ["\\[", "\\]"]
+      ],
+      inlineMath: [["\\(", "\\)"]],
+      processEscapes: true
+    },
+    svg: {
+      fontCache: "global"
+    }
+  };
+</script>
+<script
+  defer
+  id="MathJax-script"
+  src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js"
+></script>
+
+
+
+  
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/lunr.js/2.3.9/lunr.min.js"></script>
+
+  
+  <script>
+    (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+    (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+    m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+    })(window,document,'script','https://www.google-analytics.com/analytics.js','ga');
+
+    ga('create', 'UA-82472331-1', 'auto');
+    ga('send', 'pageview');
+  </script>
+</head>
+
+
+  <body>
+    
+<header id="header" class="fixed-top d-flex align-items-center">
+  <div class="container d-flex align-items-center justify-content-between">
+    <div class="logo">
+      <a href="/">
+        <img
+          id="navbar-logo"
+          src="/assets/img/sprintml-logo-black.svg"
+          alt="SprintML"
+          class="img-fluid"
+        />
+      </a>
+    </div>
+
+    <nav id="navbar" class="navbar">
+      
+      <ul>
+        <li><a class="" href="/">Home</a></li>
+        
+        <li><a class="" href="/team/">Team</a></li>
+        
+        <li><a class="" href="/blog/">Blog</a></li>
+        
+        <li><a class="" href="/phd_life/">PhD Life</a></li>
+        
+        <li><a class="" href="/outreach/">Outreach</a></li>
+        
+        <li><a class="" href="/publications/">Publications</a></li>
+        
+        <li><a class="" href="/teaching/">Teaching</a></li>
+        
+        <li><a class="" href="/applications/">Applications</a></li>
+        
+      </ul>
+
+      <i class="bi bi-list mobile-nav-toggle"></i>
+    </nav>
+    
+  </div>
+</header>
+
+
+
+    <main id="main">
+      
+
+
+<section class="blog-single">
+  <div class="container">
+    <div class="row justify-content-center">
+      <div class="col-lg-9">
+        <div class="blog-box">
+          <h2>Benchmarking Membership Privacy Risks in Preference-Based LLM Post-Training</h2>
+          <div class="meta-box">
+            <ul>
+              <li>
+                <p>
+                  <i class="bi bi-calendar-week"></i>
+                  Nov. 30, 2026
+                </p>
+              </li>
+              <li>
+                
+                
+
+                
+                
+                
+                
+                <p>
+                  <i class="bi bi-clock"></i> 2
+                  
+                  min
+                  4
+                  
+                  sec.
+                </p>
+              </li>
+              <li>
+                <p><i class="bi bi-person"></i> SprintML</p>
+              </li>
+            </ul>
+          </div>
+          <div class="content"><p align="center">
+  <strong>Accepted at NeurIPS 2026, Track on Evaluations and Datasets</strong>
+</p>
+<center>
+  Lorenzo Rossi,
+  Kaif Shaikh,
+  <a href="https://franziska-boenisch.de/">Franziska Boenisch</a>,
+  <a href="https://adam-dziedzic.com/">Adam Dziedzic</a>
+  <br><br>
+  CISPA Helmholtz Center for Information Security
+  <br><br>
+</center>
+<p align="center">
+  <strong><a href="https://openreview.net/forum?id=TIAqMV9Kzf">Paper</a></strong>
+  &nbsp;|&nbsp;
+  <strong><a href="https://openreview.net/pdf?id=TIAqMV9Kzf">PDF</a></strong>
+  &nbsp;|&nbsp;
+  <strong><a href="https://neurips.cc/virtual/2026/poster/139392">Poster</a></strong>
+  &nbsp;|&nbsp;
+  <strong><a href="#bibtex">BibTeX</a></strong>
+</p>
+<hr>
+<p><strong>TL;DR:</strong> Preference-based post-training uses records that contain a prompt, a preferred response, and a dispreferred response. We benchmark membership inference attacks (MIAs) on these complete records. Measured leakage depends on the audited record statistic and the post-training objective, and single-response audits under-report it.</p>
+<div align="center">
+  <img src="/assets/blog/preference-mia/overview.png" width="800" alt="Benchmark overview: a preference record (prompt, preferred response, dispreferred response) is used for post-training with SFT, DPO, IPO, KTO, ORPO, PPO, or GRPO; a reference-model membership inference attack then scores four audit statistics and reports privacy-utility results."/>
+</div>
+<center><em><strong>Benchmark overview.</strong> The audit treats each preference record as the protected unit, applies reference-model MIA scorers to multiple record statistics, and reports leakage alongside parameter-efficient fine-tuning (PEFT), differential privacy (DP), and canary analyses.</em></center>
+<h2 id="preference-data-changes-the-unit-of-membership">Preference Data Changes the Unit of Membership</h2>
+<p>Most MIAs for language models test whether a single sequence was in the training set. A preference record instead contains three parts, and the objective trains on the relation between the two responses. Membership of a record therefore does not reduce to membership of one sequence.</p>
+<h2 id="benchmark-protocol">Benchmark Protocol</h2>
+<p>We adapt reference-model MIAs to complete preference records and score four record statistics:</p>
+<ol>
+<li><strong>Preferred-only.</strong> The preferred response alone.</li>
+<li><strong>Dispreferred-only.</strong> The dispreferred response alone.</li>
+<li><strong>Scalar margin.</strong> The model&rsquo;s preference between the two responses, as one score.</li>
+<li><strong>Signed pair contrast.</strong> Both responses jointly, as a signed pair.</li>
+</ol>
+<p>We evaluate three preference datasets, two model families, and seven post-training objectives: supervised fine-tuning (SFT), preference optimization (DPO, IPO, KTO, ORPO), and RL-based optimization (PPO, GRPO). We also evaluate PEFT, DP, and controlled canaries.</p>
+<h2 id="key-findings">Key Findings</h2>
+<p><strong>The audited statistic matters.</strong> Auditing the response pair reveals membership evidence that a single score misses.</p>
+<p><strong>The objective matters.</strong> SFT and ORPO leak the most. KTO, PPO, and GRPO perform close to random guessing in our main evaluation.</p>
+<p><strong>Risk is imbalanced between responses.</strong> The preferred response carries the stronger signal in 94.4% of SFT and 80.0% of ORPO comparisons. DPO is more balanced.</p>
+<p><strong>Mitigations trade off differently.</strong> PEFT and DP yield privacy-utility trade-offs that vary widely across adapters and objectives.</p>
+<div align="center">
+  <img src="/assets/blog/preference-mia/leakage-by-objective.png" width="800" alt="Two bar charts over SFT, DPO, IPO, ORPO, KTO, PPO, and GRPO. Left: TPR at 1% FPR, highest for ORPO and SFT, lowest for KTO, PPO, and GRPO. Right: how often the preferred response carries the stronger membership signal, highest for SFT and ORPO, near 50% for DPO."/>
+</div>
+<center><em><strong>Post-training objectives differ in leakage and in which response carries more membership signal.</strong> Left: average true-positive rate (TPR) at 1% false-positive rate (FPR) on the main evaluation set, using the strongest attack for each run. Right: how often the preferred response carries the stronger single-response signal.</em></center>
+<h2 id="takeaways">Takeaways</h2>
+<ol>
+<li><strong>Audit complete records.</strong> Score both responses and their preference, not a single response.</li>
+<li><strong>Report the statistic and the objective.</strong> Both change the measured leakage.</li>
+<li><strong>Protect the whole record.</strong> Formal privacy methods for post-training should cover complete preference records.</li>
+</ol>
+<h2 id="bibtex">BibTeX</h2>
+<pre tabindex="0"><code>@inproceedings{rossi2026benchmarking,
+  title     = {Benchmarking Membership Privacy Risks in Preference-Based {LLM} Post-Training},
+  author    = {Rossi, Lorenzo and Shaikh, Kaif and Boenisch, Franziska and Dziedzic, Adam},
+  booktitle = {The Fortieth Annual Conference on Neural Information Processing Systems, Track on Evaluations and Datasets},
+  year      = {2026},
+  url       = {https://openreview.net/forum?id=TIAqMV9Kzf}
+}
+</code></pre></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="recent-blog">
+  <div class="container">
+    <div class="row">
+      <div class="col-lg-12">
+        <h2>Recent Blogs</h2>
+      </div>
+      
+      <div class="col-lg-4 col-md-4 col-12">
+        <div class="card">
+          <h4>Benchmarking Membership Privacy Risks in Preference-Based LLM Post-Training</h4>
+          <hr />
+          <p></p>
+          <a href="https://sprintml.com/blog/2026-11-30-membership-privacy-preference-post-training/"
+            >Read More <i class="bi bi-arrow-right"></i
+          ></a>
+          <div class="meta-content">
+            <p>
+              <i class="bi bi-calendar-week"></i>
+              Nov. 30, 2026
+            </p>
+            
+            
+
+            
+            
+            
+            
+            <p>
+              <i class="bi bi-clock"></i>2
+              
+              min
+              4
+              
+              sec.
+            </p>
+          </div>
+        </div>
+      </div>
+      
+      <div class="col-lg-4 col-md-4 col-12">
+        <div class="card">
+          <h4>Concept Removal for Frontier Image Generative Models</h4>
+          <hr />
+          <p></p>
+          <a href="https://sprintml.com/blog/2026-07-06-block-concept-removal/"
+            >Read More <i class="bi bi-arrow-right"></i
+          ></a>
+          <div class="meta-content">
+            <p>
+              <i class="bi bi-calendar-week"></i>
+              Jul. 6, 2026
+            </p>
+            
+            
+
+            
+            
+            
+            
+            <p>
+              <i class="bi bi-clock"></i>8
+              
+              min
+              41
+              
+              sec.
+            </p>
+          </div>
+        </div>
+      </div>
+      
+      <div class="col-lg-4 col-md-4 col-12">
+        <div class="card">
+          <h4>MGI: Member vs Generated Inference</h4>
+          <hr />
+          <p></p>
+          <a href="https://sprintml.com/blog/2026-07-04-mgi/"
+            >Read More <i class="bi bi-arrow-right"></i
+          ></a>
+          <div class="meta-content">
+            <p>
+              <i class="bi bi-calendar-week"></i>
+              Jul. 4, 2026
+            </p>
+            
+            
+
+            
+            
+            
+            
+            <p>
+              <i class="bi bi-clock"></i>7
+              
+              min
+              7
+              
+              sec.
+            </p>
+          </div>
+        </div>
+      </div>
+      
+    </div>
+  </div>
+</section>
+<section class="cta">
+  <div class="container">
+    <div class="row box" style="background-color: rgba(16, 11, 11, 0.3);  border-radius: 10px;">
+      <div class="col-lg-4">
+        <blockquote class="twitter-tweet">
+          <a href="https://twitter.com/SprintML/status/1912500338306793902?ref_src=twsrc%5Etfw">
+            View this SprintML post on X
+          </a>
+        </blockquote>
+      </div>
+
+      <div class="col-lg-4">
+        <blockquote class="twitter-tweet">
+          <a href="https://twitter.com/SprintML/status/1891423651334889493?ref_src=twsrc%5Etfw">
+            View this SprintML post on X
+          </a>
+        </blockquote>
+      </div>
+
+      <div class="col-lg-4">
+        <blockquote class="twitter-tweet">
+          <a href="https://twitter.com/SprintML/status/1891423195485335945?ref_src=twsrc%5Etfw">
+            View this SprintML post on X
+          </a>
+        </blockquote>
+      </div>
+    </div>
+  </div>
+
+  <script
+    async
+    src="https://platform.twitter.com/widgets.js"
+    charset="utf-8"
+  ></script>
+</section>
+ 
+    </main>
+    
+
+    
+    <footer class="footer">
+  <div class="container">
+    <div class="row justify-content-center text-center">
+      <div
+        class="col-md-9 d-flex justify-content-center align-items-center flex-column"
+      >
+        <img
+          src="/assets/img/sprintml-logo-white.svg"
+          alt="SprintML"
+          class="footer-logo"
+          width="180"
+          height="60"
+        />
+        <ul class="social-icons">
+          
+          <li>
+            <a href="https://x.com/SprintML" target="_blank" aria-label="X (Twitter)">
+              <i class="bi bi-twitter-x"></i>
+            </a>
+          </li>
+          
+          <li>
+            <a href="https://www.linkedin.com/in/sprintml-group-at-cispa-327769397/" target="_blank" aria-label="LinkedIn">
+              <i class="bi bi-linkedin"></i>
+            </a>
+          </li>
+          
+          <li>
+            <a href="https://www.youtube.com/@SprintML-Lab" target="_blank" aria-label="YouTube">
+              <i class="bi bi-youtube"></i>
+            </a>
+          </li>
+          
+        </ul>
+        <p class="text-center">
+          <span
+            >© 2026 SprintML Lab
+            </span
+          >
+        </p>
+      </div>
+    </div>
+  </div>
+</footer>
+
+    
+
+    
+<script src="/assets/vendor/purecounter/purecounter_vanilla.js"></script>
+<script src="/assets/vendor/aos/aos.js"></script>
+<script src="/assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+<script src="/assets/vendor/glightbox/js/glightbox.min.js"></script>
+<script src="/assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
+<script src="/assets/vendor/swiper/swiper-bundle.min.js"></script>
+<script src="/assets/vendor/waypoints/noframework.waypoints.js"></script>
+<script src="/assets/vendor/php-email-form/validate.js"></script>
+
+
+<script src="/assets/js/main.js"></script>
+
+  </body>
+</html>
