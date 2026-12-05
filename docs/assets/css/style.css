@@ -375,32 +375,56 @@ section {
 .grants h2 {
   color: var(--light-white);
 }
-.grants-grid {
-  display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 1.5rem;
+.grants-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 2.5rem 2rem;
 }
+.grant-item {
+  margin: 0;
+  flex: 1 1 0;
+  min-width: 140px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+/* Every logo sits in a box of the same height, so the row lines up
+   even when a caption sits under one of them. --logo-h tunes each
+   logo's optical size within that box. */
 .grant-logo {
-  height: 140px;
-  padding: 1.25rem;
+  height: 110px;
   display: flex;
   align-items: center;
   justify-content: center;
 }
 .grant-logo img {
+  height: var(--logo-h, 48px);
+  width: auto;
   max-width: 100%;
-  max-height: 100%;
   object-fit: contain;
+}
+.grant-caption {
+  color: var(--light-white);
+  opacity: 0.65;
+  font-size: 0.85rem;
+  line-height: 1.4;
+  text-align: center;
+  max-width: 220px;
+  margin: 0.6rem 0 0;
+  text-wrap: balance;
 }
 /* Logos are dark on transparent: render them white in dark mode so they stay visible */
 .darkmode .grant-logo img {
   filter: brightness(0) invert(1);
 }
-@media (max-width: 991px) {
-  .grants-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+@media (max-width: 767px) {
+  .grant-item {
+    flex: 0 0 calc(50% - 1rem);
   }
 }
+
 
 .cta {
   background: linear-gradient(
